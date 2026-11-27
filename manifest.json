@@ -1,0 +1,1 @@
+{"name": "Rybářský deník", "short_name": "Deník", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#eef2eb", "theme_color": "#163e32", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}, {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}]}
